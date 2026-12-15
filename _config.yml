@@ -1,0 +1,13 @@
+title: Torra Sowmya
+description: Linux Kernel | Outreachy | Open Source
+author: Torra Sowmya
+
+theme: jekyll-theme-hacker
+
+url: "https://sowmyatorra.github.io"
+baseurl: ""
+
+plugins:
+  - jekyll-feed
+
+show_downloads: false
