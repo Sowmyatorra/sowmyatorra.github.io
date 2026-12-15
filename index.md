@@ -17,7 +17,7 @@ Through this blog, I'll be documenting my Outreachy journey, technical learnings
 
 **Community:** Linux Kernel
 
-**Mentor:** Julian Braha
+**Mentors & Guidance:** Julian Braha, Julia Lawall, and Steven Rostedt
 
 **Internship:** December 2026 – March 2027
 
